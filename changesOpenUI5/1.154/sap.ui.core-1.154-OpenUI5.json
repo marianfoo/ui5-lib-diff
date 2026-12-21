@@ -28,5 +28,30 @@
                 "text": " sap.html: New library for native HTML element controls"
             }
         ]
+    },
+    "1.154.1": {
+        "date": "December 2026",
+        "notes": [
+            {
+                "id": "0e9ad9bfcc7fb39dd80bbb85ddf77241230b6b2c",
+                "type": "FIX",
+                "text": " XMLTemplateProcessor,sap.html: ensure complex text-content bindings are resolved correctly"
+            },
+            {
+                "id": "c5ed6411277a71690e1f9a627df7721aad75790c",
+                "type": "FIX",
+                "text": " sap.ui.core.popover.Positioning: Begin/End as physical sides are now resolved correctly in RTL"
+            },
+            {
+                "id": "5b4c6017b5658ab2b4bdb771cc5d35044c22cce3",
+                "type": "FIX",
+                "text": " sap.m.OverflowToolbar: Overflow menu can now be opened on mobile devices"
+            },
+            {
+                "id": "e2f56799a1e92b8914a28dcabe29c56a055ea585",
+                "type": "FIX",
+                "text": " core/BlockLayerUtils: Use MutationObserver to track inert during DOM preservation"
+            }
+        ]
     }
 }

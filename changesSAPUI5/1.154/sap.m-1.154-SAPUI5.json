@@ -168,5 +168,50 @@
                 "text": " m.ListItemAction: use direct shortcut definitions"
             }
         ]
+    },
+    "1.154.1": {
+        "date": "December 2026",
+        "notes": [
+            {
+                "id": "7a725b7f27aa6f4115039b0c3b0593a3a2118024",
+                "type": "FIX",
+                "text": " We now correctly expose an errorType parameter on the PDFViewer error event enabling consumers to distinguish the plugin-not-enabled case from real load failures"
+            },
+            {
+                "id": "5ca6e127c679424fd8a3da83ed9d7234d29b9bf3",
+                "type": "FIX",
+                "text": " sap.m.InputBase: value lost when set during busy state"
+            },
+            {
+                "id": "7666236749c1fd0f737f9f5800b3b056c09be1d0",
+                "type": "FIX",
+                "text": " sap.m.GenericTag: setValue(null) throws null exception"
+            },
+            {
+                "id": "c5ed6411277a71690e1f9a627df7721aad75790c",
+                "type": "FIX",
+                "text": " sap.ui.core.popover.Positioning: Begin/End as physical sides are now resolved correctly in RTL"
+            },
+            {
+                "id": "e8e057521547eb8bc01231a45372f3ce5e3d5d3f",
+                "type": "FIX",
+                "text": " sap.m.GenericTag: Mark press event to stop propagation to parent"
+            },
+            {
+                "id": "5b4c6017b5658ab2b4bdb771cc5d35044c22cce3",
+                "type": "FIX",
+                "text": " sap.m.OverflowToolbar: Overflow menu can now be opened on mobile devices"
+            },
+            {
+                "id": "bd69be402826297ef2df6911f034886a3aab215f",
+                "type": "FIX",
+                "text": " sap.m.DynamicDateRange: correct calculation of calendarWeekNumbering for Calendar control"
+            },
+            {
+                "id": "6750f946bc116a6c24738467c9664b30459b45cb",
+                "type": "FIX",
+                "text": " sap.m.MaskInput: cut event does not clear value when editable/enabled is false"
+            }
+        ]
     }
 }

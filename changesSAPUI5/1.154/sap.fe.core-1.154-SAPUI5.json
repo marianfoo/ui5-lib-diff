@@ -48,5 +48,30 @@
                 "text": " We've resolved an issue where intent-based navigation used an incorrect value for fields with TextOnly text arrangement in header facets"
             }
         ]
+    },
+    "1.154.1": {
+        "date": "December 2026",
+        "notes": [
+            {
+                "id": "75ae84324dd96f834b254964ed053084a259309a",
+                "type": "FIX",
+                "text": " We now suppress event-driven side effects during save"
+            },
+            {
+                "id": "5a65d91be28a37843839f1032dc54ee3347dd97f",
+                "type": "FIX",
+                "text": " We now compute mass action availability once per action rather than once per selected item to improve performance for large table selections"
+            },
+            {
+                "id": "302cbe23dd7033125ec2d1f758ee3a16f07b1dd3",
+                "type": "FIX",
+                "text": " We've now fixed an issue where triggering an action didn't navigate to the object detail page as expected"
+            },
+            {
+                "id": "ec62cde3d82ab096aa21caaf479c00d5f617af26",
+                "type": "FIX",
+                "text": " We've resolved an issue in hidden draft mode where a deleted draft was requested when navigating back from a subobject page"
+            }
+        ]
     }
 }

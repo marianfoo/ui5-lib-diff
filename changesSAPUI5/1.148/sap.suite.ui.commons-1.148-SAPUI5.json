@@ -1,0 +1,62 @@
+{
+    "1.148.14": {
+        "date": "Nov 2026",
+        "notes": [
+            {
+                "id": "Id82e6e1217908a5b4d352f5efca899a47eaf0d93",
+                "text": "We now route connection lines through the correct corridor between rows in network graph",
+                "type": "FIX",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "DINC1057556"
+                    }
+                ]
+            },
+            {
+                "id": "I021cd5addc36cea0bf709ea0375d8c9fc6d6fb92",
+                "text": "We've now fixed the network graph layout from repositioning unrelated nodes when a user adds a connection",
+                "type": "FIX",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "DINC1057556"
+                    }
+                ]
+            },
+            {
+                "id": "I76e7c6ebb3829ec67c0d68620407d0e57a999dc8",
+                "text": "We've now fixed overlapping nodes in the network graph dependency layout for Start-to-Start and Finish-to-Finish connections",
+                "type": "FIX",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "DINC1057556"
+                    }
+                ]
+            },
+            {
+                "id": "I27691c16d1640cbf51c4af7e5eba83f451ac2afe",
+                "text": "We've now fixed a duplicate-ID error that prevented a network graph group tooltip from rendering when opened more than once",
+                "type": "FIX",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "DINC1063222"
+                    }
+                ]
+            },
+            {
+                "id": "Idb741cd3d67fcff71320cf4630dac09fda351894",
+                "text": "We now ensure that arrow key navigation using a keyboard is intercepted only when the focus is on a timeline entry",
+                "type": "FIX",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "DINC1051932"
+                    }
+                ]
+            }
+        ]
+    }
+}

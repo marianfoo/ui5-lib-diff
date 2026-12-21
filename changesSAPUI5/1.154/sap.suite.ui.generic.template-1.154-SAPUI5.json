@@ -1,0 +1,192 @@
+{
+    "1.154.0": {
+        "date": "October 2026",
+        "notes": [
+            {
+                "id": "I19229dc962c063315bd2ffb158954bf40b721ca4",
+                "type": "FEATURE",
+                "text": "Users can now use the keyboard shortcut Alt+Enter on Windows or Option+Enter on macOS to navigate from a focused row or cell in a table to the corresponding page or application in list report pages, analytical list pages, and object pages"
+            },
+            {
+                "id": "I64ce7bfd7aea76cbabd1b1106f57e2c4daa37482",
+                "type": "FEATURE",
+                "text": "Users can now use the keyboard shortcut Ctrl+Enter on Windows or Cmd+Enter on macOS to trigger the primary action on list report pages, analytical list pages, object pages, and subobject pages"
+            },
+            {
+                "id": "I5ed72d191c964653b87faaf89a9a8a052da71982",
+                "type": "FEATURE",
+                "text": "Key users can now disable the Summarize button using Adapt UI"
+            },
+            {
+                "id": "I514ecec166a6904ea17ccede5209e908839d1fdc",
+                "type": "FIX",
+                "text": "We've resolved an issue in apps using the flexible column layout where row selections in a table on the object page weren't retained when a subobject page was opened in the third column",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "CS20260011574895"
+                    }
+                ]
+            },
+            {
+                "id": "I6bc3f9034fa86758d29998f04cde0c1f25dd75d7",
+                "type": "FIX",
+                "text": "We've resolved an issue on the object page where an error occurred when a reuse component was used in a custom section without a subsection",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "DINC0253252"
+                    }
+                ]
+            },
+            {
+                "id": "If362b2a70f03004fdf73c139092114061344941d",
+                "type": "FIX",
+                "text": "We no longer show the Configuration option in Adapt UI to key users for tables in reuse components and custom tables",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "DINC1036709"
+                    }
+                ]
+            },
+            {
+                "id": "Ie4c4a6e7aa573e61c0bfeea47186871a4c3255e9",
+                "type": "FIX",
+                "text": "We've resolved an issue where a table had unwanted padding when it was the only control in a subsection on the object page",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "DINC0959441"
+                    }
+                ]
+            },
+            {
+                "id": "I04478a7f62a857e516cb49cb3d6bc26432acd789",
+                "type": "FIX",
+                "text": "We've resolved an issue where navigating from a row in an Insights card generated from a list report opened an object page with no data",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "CS20260012512063"
+                    }
+                ]
+            },
+            {
+                "id": "Ia22a8b5e65483ed0ef62c878f69cf487bffc1e4e",
+                "type": "FIX",
+                "text": "We've resolved an issue on the list report page where nested actions in a menu button showed different states in the table toolbar and the context menu",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "DINC0958357"
+                    }
+                ]
+            },
+            {
+                "id": "I32e1168767c6f2e648e464b545edbd594b22e01d",
+                "type": "FIX",
+                "text": "We now ensure that an error message is shown on the object page when a user triggers an action on a record that has already been deleted",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "DINC0658365"
+                    }
+                ]
+            },
+            {
+                "id": "I76160cecda4f5c178bd2406ce4a697958bc124e0",
+                "type": "FIX",
+                "text": "We've resolved an issue where internal navigation stopped working after refreshing the browser on a page opened through a deep link",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "CS20260013303717"
+                    }
+                ]
+            },
+            {
+                "id": "Ie3397495d21ce8669a1c8347c3b20fd556610aaa",
+                "type": "FIX",
+                "text": "We now ensure that the Back button works correctly when navigating between multiple apps that run in sap-keep-alive mode",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "DINC1061773"
+                    }
+                ]
+            },
+            {
+                "id": "Id8dca1f373548cca26f603b68bbf482fb605f49d",
+                "type": "FIX",
+                "text": "We now ensure that the initial focus in a form is set on the first field after the user clicks Create",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "DINC1030452"
+                    }
+                ]
+            },
+            {
+                "id": "I325cd1ba4e0245e403743abfe49e5dbaaa3cef6f",
+                "type": "FIX",
+                "text": "We now ensure that no error message is shown when a user discards a custom action dialog on the object page in a flexible column layout",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "DINC1065768"
+                    }
+                ]
+            }
+        ]
+    },
+    "1.154.1": {
+        "date": "December 2026",
+        "notes": [
+            {
+                "id": "I6f10ff66cab98cad20857ee68c529d89f7bd5701",
+                "type": "FIX",
+                "text": "We now ensure that primary actions such as Save in the footer toolbar remain visible on mobile devices when the draft status message is long",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "CS20260012261178"
+                    }
+                ]
+            },
+            {
+                "id": "Iab85ba5e8080ee3fbe4f7f49ac783078df143f52",
+                "type": "FIX",
+                "text": "We've resolved an issue where the link of an object page shared using the Send Email option in the Share menu couldn't be opened in certain email clients when the URL contained single quotes",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "CS20260013386553"
+                    }
+                ]
+            },
+            {
+                "id": "I65f4fb4426a0c712533902707885c7e0d709073f",
+                "type": "FIX",
+                "text": "We've improved accessibility for screen reader users by providing text on the analytical list page to inform them that a table is available as an alternative to the chart",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "CS20260012695775"
+                    }
+                ]
+            },
+            {
+                "id": "I0be19ede6a0852bbf8cc7d5822bc91406014c03d",
+                "type": "FIX",
+                "text": "We've resolved an issue where a false warning about filters appeared on the list report page after reloading a saved view that included filters from a navigation property",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "CS20260013388658"
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -289,5 +289,76 @@
                 ]
             }
         ]
+    },
+    "1.148.14": {
+        "date": "November 2026",
+        "notes": [
+            {
+                "id": "I40c954e1f6d539a4d340efc759850c641b0889d5",
+                "type": "FIX",
+                "text": "We now ensure that the AI-assisted easy filter loads correctly for filter fields with a fixed value list that originate from a navigation property",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "DINC1020027"
+                    }
+                ]
+            },
+            {
+                "id": "I6f10ff66cab98cad20857ee68c529d89f7bd5701",
+                "type": "FIX",
+                "text": "We now ensure that primary actions such as Save in the footer toolbar remain visible on mobile devices when the draft status message is long",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "CS20260012261178"
+                    }
+                ]
+            },
+            {
+                "id": "Iab85ba5e8080ee3fbe4f7f49ac783078df143f52",
+                "type": "FIX",
+                "text": "We've resolved an issue where the link of an object page shared using the Send Email option in the Share menu couldn't be opened in certain email clients when the URL contained single quotes",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "CS20260013386553"
+                    }
+                ]
+            },
+            {
+                "id": "I65f4fb4426a0c712533902707885c7e0d709073f",
+                "type": "FIX",
+                "text": "We've improved accessibility for screen reader users by providing text on the analytical list page to inform them that a table is available as an alternative to the chart",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "CS20260012695775"
+                    }
+                ]
+            },
+            {
+                "id": "I0be19ede6a0852bbf8cc7d5822bc91406014c03d",
+                "type": "FIX",
+                "text": "We've resolved an issue where a false warning about filters appeared on the list report page after reloading a saved view that included filters from a navigation property",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "CS20260013388658"
+                    }
+                ]
+            },
+            {
+                "id": "I5ed72d191c964653b87faaf89a9a8a052da71982",
+                "type": "FIX",
+                "text": "The Summarize button can now be hidden by app developers by configuring the manifest file or by key users using the Adapt UI option",
+                "references": [
+                    {
+                        "type": "SNOW",
+                        "reference": "DINC1075123"
+                    }
+                ]
+            }
+        ]
     }
 }

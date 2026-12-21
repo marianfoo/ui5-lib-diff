@@ -143,5 +143,30 @@
                 "text": " We now ensure that navigation context data is cached before draft dialogs are displayed"
             }
         ]
+    },
+    "1.148.11": {
+        "date": "November 2026",
+        "notes": [
+            {
+                "id": "078b8501f3ab944c4193424adf21802cfed9027c",
+                "type": "FIX",
+                "text": " We now suppress event-driven side effects during save"
+            },
+            {
+                "id": "428590dcd7467a110301df57de43dcdc01e2e04c",
+                "type": "FIX",
+                "text": " We now compute mass action availability once per action rather than once per selected item to improve performance for large table selections"
+            },
+            {
+                "id": "f987bab3f3d732541538cef5be18be163cf67933",
+                "type": "FIX",
+                "text": " We've now fixed an issue where triggering an action didn't navigate to the object detail page as expected"
+            },
+            {
+                "id": "40b7199bef141752ad8c1047db1eb3cb878d0faa",
+                "type": "FIX",
+                "text": " We've resolved an issue in hidden draft mode where a deleted draft was requested when navigating back from a subobject page"
+            }
+        ]
     }
 }
